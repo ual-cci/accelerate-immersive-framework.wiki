@@ -72,12 +72,12 @@ You can see that we are explcitly telling the physics engine to use Ammo.js. Nex
 
 ```html
 <a-plane ammo-body="type: static" 
-               ammo-shape="type: box"
-               position="0 0 -4"
-               rotation="-90 0 0"
-               width="8"
-               height="8"
-               color="yellow"></a-plane>
+         ammo-shape="type: box"
+         position="0 0 -4"
+         rotation="-90 0 0"
+         width="8"
+         height="8"
+         color="yellow"></a-plane>
 ```
 
 > NB: The formatting in HTML is not very important, so here I've decided to put each attribute of this `<a-plane>` onto seperate lines to help readbility, but this isn't required. Often you will see each entity declared on a single long line, and that is also fine.
