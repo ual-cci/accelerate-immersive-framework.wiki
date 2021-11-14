@@ -17,3 +17,86 @@ Technically, as it stands, the physics engine doesn't really have an engine. We 
 ```html
 <script src="https://mixedreality.mozilla.org/ammo.js/builds/ammo.wasm.js"></script>
 ```
+
+# 2. Adding Physics to Objects
+
+Now is a good time to have a quick look at this example on Mimic to see what we're dealing with: [A-Frame Physics - Falling Box](https://mimicproject.com/code/6efc7226-ad09-ea3e-0ae2-f3c417fc9c72), code below:
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+    <script src="https://mixedreality.mozilla.org/ammo.js/builds/ammo.wasm.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/n5ro/aframe-physics-system@v4.0.1/dist/aframe-physics-system.min.js"></script>
+  </head>
+  <body>
+    <a-scene physics="driver: ammo">
+      <a-entity camera position="0 1.6 5" look-controls wasd-controls></a-entity>
+      <!-- YELLOW PLANE -->
+      <a-plane ammo-body="type: static" 
+               ammo-shape="type: box"
+               position="0 0 -4"
+               rotation="-90 0 0"
+               width="8"
+               height="8"
+               color="yellow"></a-plane>
+      <!-- RED BOX -->
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="0 4 -2" 
+             width="3"
+             height="2"
+             depth="1"
+             color="red"></a-box>
+      <!-- BLUE BOX -->
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="2 10 0" 
+             width="1" 
+             height="1" 
+             depth="1"
+             color="blue"></a-box>
+    </a-scene>
+  </body>
+</html>
+```
+
+As you can see, there still isn't much code and it should still look quite familiar. We are starting a new `<a-scene>` and adding simple A-Frame `<a-box>`'s and a `<a-plane>` - pretty normal! But you'll see some things specific to the physics engine. First thing of note is how we actually add physics to our scene:
+
+```html
+<a-scene physics="driver: ammo">
+```
+
+You can see that we are explcitly telling the physics engine to use Ammo.js. Next let's look at the first object, the `<a-plane>`:
+
+```html
+<a-plane ammo-body="type: static" 
+               ammo-shape="type: box"
+               position="0 0 -4"
+               rotation="-90 0 0"
+               width="8"
+               height="8"
+               color="yellow"></a-plane>
+```
+
+> NB: The formatting in HTML is not very important, so here I've decided to put each attribute of this `<a-plane>` onto seperate lines to help readbility, but this isn't required. Often you will see each entity declared on a single long line, and that is also fine.
+
+The `<a-plane>` here is the floor of our scene. The floor should not move and remain static compared to any other body in the scene, so we declare that with `ammo-body="type: static"`. Next we need to tell the engine what shape it is for it to be able to perform the maths involved with checking collisions. Although our plane technically has 0 depth (like a sheet of paper), that isn't very easy to compute with, so we tell Ammo that our `<a-plane>` is a box: `ammo-shape="type: box"`. Then we do some usual positioning; rotating; give it some dimensions and a colour.
+
+Next lets look at a dynamic element, the blue box that falls into the scene:
+
+```html
+<!-- BLUE BOX -->
+<a-box ammo-body="type: dynamic" 
+       ammo-shape="type: box"
+       position="2 10 0" 
+       width="1" 
+       height="1" 
+       depth="1"
+       color="blue"></a-box>
+```
+
+We want this entity to move in the scene and to react to other elements it might collide with, so we declare that with `ammo-body="type: dynamic"`. Everything else should seem pretty self-explanatory by now. Notice that we are setting the position of the box quite high up, so that when the scene runs it will fall down and hit the edge of the plane - just to demonstrate the physics in action.
+
+That's all there is to it really! It's worth noting that natural physics like this is really computationally heavy, so if you make a large complex scene you might notice it slowing down - particularly if you are running it on a headset, through the headset browser (like the Oculus browser). But scenes need to get pretty big and have many dynamic objects before this is a problem.
