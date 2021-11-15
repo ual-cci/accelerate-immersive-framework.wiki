@@ -39,3 +39,30 @@ I then exported this scene as a __GLB__ file. I chose a __GLB__ file rather than
 A GLTF and a GLB are related formats, so we can use A-Frame's `<a-gltf-model>` tags. When we open this scene now you'll see our own trees as well as the tree provided by A-Frame Environment Component:
 
 [[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/tree-scene.png|alt=A tree GLB in A-Frame]]
+
+### 3. Adding Fog
+
+Next we'll make it a bit more atmospheric with some fog! This is _another_ really simple thing to do, but really goes a long way in building a more immersive environment. Fog is built into A-Frame so we don't need to include anything new into the document, simply add it as an attribute to your scene:
+
+```html
+<a-scene fog="type: exponential; density: 0.12; color: #5d694a;">
+  <!-- The rest of your scene would be here -->
+</a-scene>
+```
+
+There are a few parameters you can change to customise the fog, [see those in the A-Frame documentation here](https://aframe.io/docs/1.2.0/components/fog.html). We have set it to exponential to get a slightly more natural build up on density, set the density itself and then a colour. That should give you a scene a bit like this:
+
+[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/trees-w-fog.png|alt=Fog in the scene]]
+
+As you move around the scene you should see that far away object slowly become visible as you approach them. We can take this a step further with a bit on animation. Animation in A-Frame is something we could really dive into, but like everything else it's very simple and hopefully quite self-explanatory when you see the code:
+
+```html
+<a-scene fog="type: exponential; density: 0.12;"
+         animation="property: fog.color; dur: 7000;
+                    from: #6c9e9c; to: #3f5f69;
+                    loop: true; dir: alternate">
+  <!-- The rest of your scene would be here -->
+</a-scene>
+```
+
+As the code suggest, we are choosing to animate the `fog.color` property in our scene. The duration (`dur`) is the time in milliseconds - 1 second is 1000 milliseconds - so we are animating over a period of 7 seconds. We choose to animate `from` one colour `to` another - in our case two shades of foggy blue. We tell it to loop forever with `loop: true;` and to reverse direction with `dir: alternate;` to make the animation seamless, rather than having a sudden change back to the first colour every 7 seconds.
