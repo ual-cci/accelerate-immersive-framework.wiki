@@ -1,5 +1,7 @@
 World building is a big part of what these 3D and virtual reality frameworks offer. In the hands of an inventive artist or 3D designer really exciting things can be done without much code at all. This guide will hopefully show you some foundational things to know which can add a lot to your scene.
 
+[__See the final scene on Mimic here.__](https://mimicproject.com/code/f4065ad7-2574-4b7a-d038-4b64f408da0b)
+
 ### 1. An Environment in One Line
 
 There is a really amazing A-Frame addon called [A-Frame Environment Component](https://github.com/supermedium/aframe-environment-component) which allows you to immediately add a 3D environment to your scene. This is really handy and _really_ easy. First we need to include the library by adding the following line inside your documents `<head></head>` tag:
@@ -66,3 +68,5 @@ As you move around the scene you should see that far away object slowly become v
 ```
 
 As the code suggest, we are choosing to animate the `fog.color` property in our scene. The duration (`dur`) is the time in milliseconds - 1 second is 1000 milliseconds - so we are animating over a period of 7 seconds. We choose to animate `from` one colour `to` another - in our case two shades of foggy blue. We tell it to loop forever with `loop: true;` and to reverse direction with `dir: alternate;` to make the animation seamless, rather than having a sudden change back to the first colour every 7 seconds.
+
+[__See the final scene on Mimic here.__](https://mimicproject.com/code/f4065ad7-2574-4b7a-d038-4b64f408da0b)
