@@ -71,4 +71,8 @@ As the code suggest, we are choosing to animate the `fog.color` property in our 
 
 [__See the final scene on Mimic here.__](https://mimicproject.com/code/f4065ad7-2574-4b7a-d038-4b64f408da0b)
 
-See a [much more developed example here](https://a-frame-moods-animated.glitch.me/) demonstrating what can be done with some simple 3D models, carefuly colour choices and some animated fog! [There is an accompanying tutorial for that scene here](https://ottifox.com/develop/2017/08/30/animate-moods-in-webvr-with-aframe.html).
+See a [much more developed example here](https://a-frame-moods-animated.glitch.me/) demonstrating what can be done with some simple 3D models, carefuly colour choices and some animated fog! 
+
+[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/fog-scene.png|alt=A nice foggy scene]]
+
+[There is an accompanying tutorial for that scene here](https://ottifox.com/develop/2017/08/30/animate-moods-in-webvr-with-aframe.html).
