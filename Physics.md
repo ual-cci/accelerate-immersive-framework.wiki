@@ -33,87 +33,31 @@ Now is a good time to have a quick look at this example on Mimic to see what we'
     <script src="https://cdn.jsdelivr.net/gh/n5ro/aframe-physics-system@v4.0.1/dist/aframe-physics-system.min.js"></script>
   </head>
   <body>
-    <a-scene physics="driver: ammo;">
+    <a-scene physics="driver: ammo">
       <!-- YELLOW PLANE -->
       <a-plane ammo-body="type: static" 
                ammo-shape="type: box"
-               position="0 -3 -10"
+               position="0 0 -10"
                rotation="-90 0 0"
                width="8"
                height="8"
-               color="lightgrey"></a-plane>
+               color="yellow"></a-plane>
       <!-- RED BOX -->
       <a-box ammo-body="type: dynamic" 
              ammo-shape="type: box"
-             position="0 -1 -10" 
+             position="0 4 -8" 
              width="3"
-             height="1"
-             depth="3"
+             height="2"
+             depth="1"
              color="red"></a-box>
       <!-- BLUE BOX -->
       <a-box ammo-body="type: dynamic" 
              ammo-shape="type: box"
-             position="0 0 -10" 
-             width="2.5"
-             height="1.5"
-             depth="2.5"
-             color="blue"></a-box>
-      <!-- GREEN BOX -->
-      <a-box ammo-body="type: dynamic" 
-             ammo-shape="type: box"
-             position="0 1.8 -10" 
-             width="2"
-             height="2"
-             depth="2"
-             color="green"></a-box>
-
-      <!-- ORANGE BOX -->
-      <a-box ammo-body="type: dynamic" 
-             ammo-shape="type: box"
-             position="0 3.8 -10" 
-             width="1"
-             height="2.5"
+             position="2 10 -6" 
+             width="1" 
+             height="1" 
              depth="1"
-             color="orange"></a-box>
-
-      <!-- RED BOX -->
-      <a-box ammo-body="type: dynamic" 
-             ammo-shape="type: box"
-             position="0 4.8 -10" 
-             width="3"
-             height="0.5"
-             depth="3"
-             color="red"></a-box>
-
-      <!-- YELLOW BOXES -->
-      <a-box ammo-body="type: dynamic" 
-             ammo-shape="type: box"
-             position="-1 5.2 -10" 
-             width="0.5"
-             height="0.8"
-             depth="0.5"
-             color="yellow"></a-box>
-      <a-box ammo-body="type: dynamic" 
-             ammo-shape="type: box"
-             position="1 5.2 -10" 
-             width="0.5"
-             height="0.8"
-             depth="0.5"
-             color="yellow"></a-box>
-      <a-box ammo-body="type: dynamic" 
-             ammo-shape="type: box"
-             position="0 5.2 -11" 
-             width="0.5"
-             height="0.8"
-             depth="0.5"
-             color="yellow"></a-box>
-      <a-box ammo-body="type: dynamic" 
-             ammo-shape="type: box"
-             position="0 5.2 -9" 
-             width="0.5"
-             height="0.8"
-             depth="0.5"
-             color="yellow"></a-box>
+             color="blue"></a-box>
     </a-scene>
   </body>
 </html>
