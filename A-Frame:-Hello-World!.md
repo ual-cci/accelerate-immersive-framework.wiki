@@ -1,6 +1,8 @@
 A-Frame is a very powerful framework for developing 3D virtual reality environments. The great thing about A-Frame is that it uses a very simple markup language to interface with it which you can type directly into a simple HTML document. 
 
-The [_Hello World!_](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) of A-Frame looks something like this:
+The [_Hello World!_](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) of A-Frame looks something like this, with the code below:
+
+[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/a-frame-hello-world.png|alt=A-Frame hello world]]
 
 ```html
 <!DOCTYPE html>
