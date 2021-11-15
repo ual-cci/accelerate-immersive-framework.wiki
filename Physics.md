@@ -22,6 +22,8 @@ Technically, as it stands, the physics engine doesn't really have an engine. We 
 
 Now is a good time to have a quick look at this example on Mimic to see what we're dealing with: [A-Frame Physics - Falling Box](https://mimicproject.com/code/6efc7226-ad09-ea3e-0ae2-f3c417fc9c72), code below:
 
+[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/falling-box.png|alt=a falling box]]
+
 ```html
 <!DOCTYPE html>
 <html>
