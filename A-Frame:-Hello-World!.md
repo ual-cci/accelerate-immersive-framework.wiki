@@ -86,8 +86,8 @@ And that's pretty much it! A-Frame scenes just develop by layering on top of the
 
 # Task
 
-[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/super-simple.png|alt=super simple a-frame setup]]
-
 Use [this as a starting point](https://mimicproject.com/code/02c8cb2a-43c1-0998-4f1b-fa6d6b353b5e) and try changing the colour; moving the box around; adding some other geometries; adding a sky; and whatever else!
+
+[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/super-simple.png|alt=super simple a-frame setup]]
 
 If you're feeling confident checkout the [A-Frame documentation for geometry](https://aframe.io/docs/1.2.0/components/geometry.html) and see if there are some other basic geometries you could add.
