@@ -91,3 +91,7 @@ Use [this as a starting point](https://mimicproject.com/code/02c8cb2a-43c1-0998-
 [[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/super-simple.png|alt=super simple a-frame setup]]
 
 If you're feeling confident checkout the [A-Frame documentation for geometry](https://aframe.io/docs/1.2.0/components/geometry.html) and see if there are some other basic geometries you could add.
+
+> We will give you a number of Mimic projects as starting points throughout these guides. To save a version to your own profile you can edit and save, you'll need to "__fork__" the project on Mimic, which just means saving your own version. To do that click on the _gear_ in the menu bar, and then click _fork_:
+
+[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/fork-a-project.png|alt=how to fork a project]]
