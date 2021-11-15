@@ -106,10 +106,10 @@ That's all there is to it really! It's worth noting that natural physics like th
 
 # Task - Build a Tower
 
-Building a tower is a natural thing to do when you have an infinite supply of building blocks, so let's do that! You now know how to place objects in a scene and add physics to them. [Use this basic scene as a starting point](https://mimicproject.com/code/017efbf6-60a1-fbf9-e70e-de74293f4d61):
+Building a tower is a natural thing to do when you have an infinite supply of building blocks, so let's do that! You now know how to place objects in a scene and add physics to them. [Use this basic scene as a starting point](https://mimicproject.com/code/25859729-04a3-84ba-6c1d-e931d0ee928a):
 
 [[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/tower-base.png|alt=a starting point for a tower]]
 
-Now just get creative! Here is my tower:
+Now just get creative! [Here is my tower which you can see on Mimic here](https://mimicproject.com/code/2c82f252-bb24-78ad-7286-e62638368e92), feel free to fork it:
 
 [[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/simple-tower.png|alt=my tower]]
