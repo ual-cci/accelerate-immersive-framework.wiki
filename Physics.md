@@ -2,7 +2,7 @@ There are numerous addons for A-Frame, generally from the A-Frame community, whi
 
 ---
 
-# 1. Adding the Physics Engine
+### 1. Adding the Physics Engine
 
 We are going to use an addon called [AFrame-Physics-System](https://github.com/n5ro/aframe-physics-system). Using addons in A-Frame is easy and follows along with the general A-Frame working method. Generally the addon exists as a seperate JavaScript file which you can either download and add locally on your machine, or you can often find a link for the addon hosted online somewhere. In our case we are going to add the physics engine using the following line inside our documents `<head></head>` tags:
 
@@ -18,7 +18,7 @@ Technically, as it stands, the physics engine doesn't really have an engine. We 
 <script src="https://mixedreality.mozilla.org/ammo.js/builds/ammo.wasm.js"></script>
 ```
 
-# 2. Adding Physics to Objects
+### 2. Adding Physics to Objects
 
 Now is a good time to have a quick look at this example on Mimic to see what we're dealing with: [A-Frame Physics - Falling Box](https://mimicproject.com/code/6efc7226-ad09-ea3e-0ae2-f3c417fc9c72), code below:
 
@@ -33,32 +33,87 @@ Now is a good time to have a quick look at this example on Mimic to see what we'
     <script src="https://cdn.jsdelivr.net/gh/n5ro/aframe-physics-system@v4.0.1/dist/aframe-physics-system.min.js"></script>
   </head>
   <body>
-    <a-scene physics="driver: ammo">
-      <a-entity camera position="0 1.6 5" look-controls wasd-controls></a-entity>
+    <a-scene physics="driver: ammo;">
       <!-- YELLOW PLANE -->
       <a-plane ammo-body="type: static" 
                ammo-shape="type: box"
-               position="0 0 -4"
+               position="0 -3 -10"
                rotation="-90 0 0"
                width="8"
                height="8"
-               color="yellow"></a-plane>
+               color="lightgrey"></a-plane>
       <!-- RED BOX -->
       <a-box ammo-body="type: dynamic" 
              ammo-shape="type: box"
-             position="0 4 -2" 
+             position="0 -1 -10" 
              width="3"
-             height="2"
-             depth="1"
+             height="1"
+             depth="3"
              color="red"></a-box>
       <!-- BLUE BOX -->
       <a-box ammo-body="type: dynamic" 
              ammo-shape="type: box"
-             position="2 10 0" 
-             width="1" 
-             height="1" 
-             depth="1"
+             position="0 0 -10" 
+             width="2.5"
+             height="1.5"
+             depth="2.5"
              color="blue"></a-box>
+      <!-- GREEN BOX -->
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="0 1.8 -10" 
+             width="2"
+             height="2"
+             depth="2"
+             color="green"></a-box>
+
+      <!-- ORANGE BOX -->
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="0 3.8 -10" 
+             width="1"
+             height="2.5"
+             depth="1"
+             color="orange"></a-box>
+
+      <!-- RED BOX -->
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="0 4.8 -10" 
+             width="3"
+             height="0.5"
+             depth="3"
+             color="red"></a-box>
+
+      <!-- YELLOW BOXES -->
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="-1 5.2 -10" 
+             width="0.5"
+             height="0.8"
+             depth="0.5"
+             color="yellow"></a-box>
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="1 5.2 -10" 
+             width="0.5"
+             height="0.8"
+             depth="0.5"
+             color="yellow"></a-box>
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="0 5.2 -11" 
+             width="0.5"
+             height="0.8"
+             depth="0.5"
+             color="yellow"></a-box>
+      <a-box ammo-body="type: dynamic" 
+             ammo-shape="type: box"
+             position="0 5.2 -9" 
+             width="0.5"
+             height="0.8"
+             depth="0.5"
+             color="yellow"></a-box>
     </a-scene>
   </body>
 </html>
@@ -102,3 +157,15 @@ Next lets look at a dynamic element, the blue box that falls into the scene:
 We want this entity to move in the scene and to react to other elements it might collide with, so we declare that with `ammo-body="type: dynamic"`. Everything else should seem pretty self-explanatory by now. Notice that we are setting the position of the box quite high up, so that when the scene runs it will fall down and hit the edge of the plane - just to demonstrate the physics in action.
 
 That's all there is to it really! It's worth noting that natural physics like this is really computationally heavy, so if you make a large complex scene you might notice it slowing down - particularly if you are running it on a headset, through the headset browser (like the Oculus browser). But scenes need to get pretty big and have many dynamic objects before this is a problem.
+
+---
+
+# Task - Build a Tower
+
+Building a tower is a natural thing to do when you have an infinite supply of building blocks, so let's do that! You now know how to place objects in a scene and add physics to them. [Use this basic scene as a starting point](https://mimicproject.com/code/017efbf6-60a1-fbf9-e70e-de74293f4d61):
+
+[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/tower-base.png|alt=a starting point for a tower]]
+
+Now just get creative! Here is my tower:
+
+[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/simple-tower.png|alt=my tower]]
