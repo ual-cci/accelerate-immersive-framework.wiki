@@ -70,3 +70,5 @@ As you move around the scene you should see that far away object slowly become v
 As the code suggest, we are choosing to animate the `fog.color` property in our scene. The duration (`dur`) is the time in milliseconds - 1 second is 1000 milliseconds - so we are animating over a period of 7 seconds. We choose to animate `from` one colour `to` another - in our case two shades of foggy blue. We tell it to loop forever with `loop: true;` and to reverse direction with `dir: alternate;` to make the animation seamless, rather than having a sudden change back to the first colour every 7 seconds.
 
 [__See the final scene on Mimic here.__](https://mimicproject.com/code/f4065ad7-2574-4b7a-d038-4b64f408da0b)
+
+See a [much more developed example here](https://a-frame-moods-animated.glitch.me/) demonstrating what can be done with some simple 3D models, carefuly colour choices and some animated fog! [There is an accompanying tutorial for that scene here](https://ottifox.com/develop/2017/08/30/animate-moods-in-webvr-with-aframe.html).
