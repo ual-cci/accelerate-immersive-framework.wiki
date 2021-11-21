@@ -31,3 +31,17 @@ Flying around your seen is always fun, but also often a necessary way to debug i
 ```
 
 With that simple addition we are no longer bound to a ground plane. [Look up and around and move around with the WASD keys and have a go flying around! (Click here to give it a go)](https://mimicproject.com/code/0f190a9f-106e-fa85-5a09-4d711c6ee99d)
+
+# 2. Player Objects
+
+Sometimes there is good reason to _attach_ things to the player which move around with the user. A simple example of this is to add an object in front of the player. Take special note of the _nesting_ of entities below:
+
+```html
+<a-entity movement-controls="fly: true">
+  <a-entity camera position="0 1.6 0" look-controls>
+    <a-box position="0.5 0 -1" scale="0.5 0.5 0.5" color="#A2A"></a-box>
+  </a-entity>
+</a-entity>
+```
+
+We have placed the `<a-box>` _inside_ the `camera` entity (by inside I mean inside the `<a-entity camera ... > ... `</a-entity>` tags.
