@@ -2,7 +2,7 @@ You may already have noticed but you can move around your scene using the arrow 
 
 There are ways to augment the movement controls however to further make it your own.
 
-# 1. Basaic Setup
+# 1. Basic Setup
 
 
 
