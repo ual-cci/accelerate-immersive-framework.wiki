@@ -44,4 +44,8 @@ Sometimes there is good reason to _attach_ things to the player which move aroun
 </a-entity>
 ```
 
-We have placed the `<a-box>` _inside_ the `camera` entity (by inside I mean inside the `<a-entity camera ... > ... `</a-entity>` tags.
+We have placed the `<a-box>` _inside_ the `camera` entity (by inside I mean inside the `<a-entity camera ... > ... </a-entity>` tags). Much like the `camera` entity inherits the movements attached to its parent entity, anything we place _inside_ our camera entity will inherit the `look-controls` _and_ the movement. So this means the box we have placed in the scene will move around with us.
+
+Just to make it a bit more interesting [take a look at this example where the box has been animated, flying around the player camera](https://mimicproject.com/code/a086bfbe-762a-db55-e41a-93d93fd389ad).
+
+This gets much more exciting with physics! 
