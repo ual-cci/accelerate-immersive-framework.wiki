@@ -50,4 +50,4 @@ Just to make it a bit more interesting [take a look at this example where the bo
 
 This gets much more exciting with physics! If we add physics to a geometry we have attached to the player, then the player can collide with objects as they move through the world. [Take a look at this example where you can destroy a big tower and watch it collapse, it's quite satisfying...](https://mimicproject.com/code/d25a6475-5c77-50a2-9775-b60d093f6e90)
 
-[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/big_tower.png|alt=big tower example]]
+[[[https://github.com/ual-cci/accellerate-immersive-framework/blob/main/images/big_tower.png|alt=big tower example]]](https://mimicproject.com/code/d25a6475-5c77-50a2-9775-b60d093f6e90)
