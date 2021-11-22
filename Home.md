@@ -6,11 +6,9 @@
 
 ## Links
 
-###[Getting Started with Mimic](https://mimicproject.com/getting-started/beginner)
+### [Getting Started with Mimic](https://mimicproject.com/getting-started/beginner)
 
-### A-Frame
-
-[A-Frame](https://aframe.io/)
+### [A-Frame](https://aframe.io/)
 
 ### Mimic Examples / Starter Projects
 
