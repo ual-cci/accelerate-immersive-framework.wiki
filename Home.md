@@ -21,6 +21,4 @@ Here are some links to fun A-Frame projects:
 
 [Vartiste](https://vartiste.xyz/)
 
-[Poetic Android](https://github.com/poeticAndroid/a-game)
-
-[WebXR Wizardry Initiative](https://planetvoodoo.org/webxr-wizardry-initiative/)
+[Some notes while learning about A-Frame (more useful guides)](https://jgbarah.github.io/aframe-playground/)
