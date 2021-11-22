@@ -6,6 +6,10 @@
 
 ## Links
 
+### Mimic
+
+[Getting Started with Mimic](https://mimicproject.com/getting-started/beginner)
+
 ### Mimic Examples / Starter Projects
 
 [A-Frame: Hello World!](https://mimicproject.com/code/0f4dfb4f-8ec9-6c1b-5803-dc24bba0a9c8)
