@@ -6,9 +6,7 @@
 
 ## Links
 
-### Mimic
-
-[Getting Started with Mimic](https://mimicproject.com/getting-started/beginner)
+[### Getting Started with Mimic](https://mimicproject.com/getting-started/beginner)
 
 ### A-Frame
 
