@@ -10,9 +10,7 @@
 
 ### [A-Frame](https://aframe.io/)
 
-### Accelerate Platform Development site
-
-[Accelerate Platform site](https://accelerate-editor.web.app/about)
+### [Accelerate Platform site](https://accelerate-editor.web.app/about)
 
 ### Mimic Examples / Starter Projects
 
