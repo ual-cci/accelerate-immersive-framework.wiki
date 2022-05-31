@@ -10,6 +10,10 @@
 
 ### [A-Frame](https://aframe.io/)
 
+### Accelerate Platform Development site
+
+[Accelerate Platform site](https://accelerate-editor.web.app/about)
+
 ### Mimic Examples / Starter Projects
 
 [A-Frame: Hello World!](https://mimicproject.com/code/0f4dfb4f-8ec9-6c1b-5803-dc24bba0a9c8)
