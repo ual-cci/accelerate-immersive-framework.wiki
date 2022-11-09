@@ -41,3 +41,5 @@ Owner:
 Given that an Accelerate Editor document is a live document any changes made (whether by typing in the code editor, adding snippets or editing through the Scene Inspector) will be reflected in the document and thus shown in all the collaborators documents too.
 
 Try collaboratively making a scene with some friends!
+
+> Sometimes having **Auto Render** on while lots of people are working on the same document can become a little chaotic, it might be worth turning it off if a lot is happening at once. But there might be some communication needed to make sure you're not all working on the same part of the document at the same time!
