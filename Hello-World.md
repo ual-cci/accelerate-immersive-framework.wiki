@@ -4,7 +4,7 @@ In this first guide we'll walk through the The [_Hello World!_](https://en.wikip
 
 If you haven't already, first you need to make a profile on the Accelerate Editor by inputting some basic details [at the login page here](https://accelerate-editor.web.app/login). If you already have an account just login!
 
-### Making a new document
+### 1. Making a new document
 
 > As all worlds you build through the editor are "live documents", we will refer anything you create through the editor as a _document_, more on this later.
 
@@ -18,7 +18,7 @@ You will be greeted with a screen like this:
 
 You can change the default document title by simply clicking on it. We recommend you do so simply to make finding your own documents easier. It will also make collaborating easier in future ;)
 
-### Adding Primitives
+### 2. Adding Primitives
 
 > Basic built in shapes in 3D graphics editing software are often called _primitives_, so we'll stick with that convention too.
 
@@ -34,13 +34,13 @@ For now leave all the values as they are and just press **Insert**. This should 
 
 ![A red box](./images/hello-world_red-box.png)
 
-### Entering Virtual Reality
+### 3. Entering Virtual Reality
 
 How exciting! We are building a world. You can _enter_ this world by clicking on the **VR** button in the **bottom right-hand corner** of your scene. When you click on this you will enter the virtual reality space and you can move around this space as you would most other first-person video games. This means using the mouse (or trackpad) to look around, and the arrow keys (up, down, left and right) to move around (you can also use the **w**, **a**, **s** and **d** keys instead of the arrow keys if you prefer). You will also noticed that clicking on the VR button will make your scene full screen, you can **exit** fullscreen mode and the VR world by pressing the **escape key** on your keyboard.
 
 ![Inside VR](./images/hello-world_vr-space.png)
 
-### The Live Document
+### 4. The Live Document
 
 The special thing about the Accelerate Editor is that your 3D world exists in virtual reality, but also as code, and that code is available to you at all times - this is the **live document**. To view the code click on the little arrow in the **top right-hand corner** of your scene.
 
@@ -96,7 +96,7 @@ If you left the code editor open while you did so, you will have see the cylinde
 
 You can auto-format the code to neaten things up again if you'd like. We will likely make use of the code editor in future, but for now you can hide the code.
 
-### The Scene Inspector
+### 5. The Scene Inspector
 
 You will have also noticed that our blue box has disappeared? Another way we can inspect and manipulate our scene is with the **Scene Inspector**. Open the scene inspector by clicking on the **Insect Scene** button in the top left of your scene - will use this to find our blue box.
 
@@ -116,7 +116,7 @@ When you click on this, the changes you have made in the inspector are used to u
 
 ![Latest scene](./images/hello-world_latest-scene.png)
 
-### Wrapping Up
+### 6. Wrapping Up
 
 We have covered a lot of ground in this first intro to the Accelerate Editor, so that's a good time to pause! We will be returning to all of the concepts introduced in this guide in future guides so don't worry about memorizing any of it. It was simply our intention to introduce the many features of the Accelerate Editor and ways it can be used. The aim of the editor is to allow for those with little or no coding experience an enjoyable and simple process of creating VR worlds, and those with more coding experience the ability to look under-the-hood and manipulate the world in code if they prefer.
 
