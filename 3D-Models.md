@@ -120,6 +120,8 @@ To fix this let's open the **Scene Inspector** and reduce the scale and change t
 
 Now save your changes (save button in the top left) and explore your new scene!
 
-![Finale scene](./images/3d-models_final-scene.png)
+![Final scene](./images/3d-models_final-scene.png)
 
 You can see the scene I have created [here](https://accelerate-editor.web.app/code/1cab56ae-69ed-66c7-ce30-59216da3dfa8).
+
+> If you want to make your own models just make sure to export the model as a `.GLB` and the steps will be exactly the same as above!
