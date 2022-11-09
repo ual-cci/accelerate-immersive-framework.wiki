@@ -14,6 +14,15 @@
 - [Collaboration](https://accelerate-editor.web.app/code/193473d0-54a1-458f-0c8f-6025a34f1ab5)
 - [World Building](https://accelerate-editor.web.app/code/014cec87-dbd4-4b39-0f86-22bc73385128)
 
+### Old Guides Made for Early Accelerate Workshops
+
+> These guides are mainly centered around learning A-Frame more directly and interfacing through code.
+
+- [Hello World](https://github.com/ual-cci/accelerate-immersive-framework/wiki/OLD_Hello-World)
+- [Movement](https://github.com/ual-cci/accelerate-immersive-framework/wiki/OLD_Movement)
+- [Physics](https://github.com/ual-cci/accelerate-immersive-framework/wiki/OLD_Pysics)
+- [World Building](https://github.com/ual-cci/accelerate-immersive-framework/wiki/OLD_World-Building)
+
 ### Mimic Examples / Starter Projects
 
 > The Accelerate Editor was build on top of an older project called MIMIC. The early guides and experiments were built using that platform. The two platforms are very much interoperable and so these examples are left in for reference.
