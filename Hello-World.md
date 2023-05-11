@@ -2,7 +2,7 @@
 
 In this first guide we'll walk through the The [_Hello World!_](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) of the _Accelerate Editor_. We will cover the basics of adding primitive shapes available to you through the snippet editor, moving and editing these primitives and how you can interact with your basic world in virtual reality!
 
-If you haven't already, first you need to make a profile on the Accelerate Editor by inputting some basic details [at the login page here](https://accelerate-editor.web.app/login). If you already have an account just login!
+If you haven't already, first you need to make a profile on the Accelerate Editor by inputting some basic details [at the login page here](https://accelerate-immersive-framework.web.app/about). If you already have an account just login!
 
 ### 1. Making a new document
 
